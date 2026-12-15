@@ -5,11 +5,13 @@ export type Tag =
   | "JavaScript"
   | "TypeScript"
   | "React"
+  | "Next.js"
   | "Tailwind CSS"
   | "PWA"
   | "Express"
   | "MongoDB"
-  | "MySQL";
+  | "MySQL"
+  | "Supabase";
 
 // En text på både svenska och engelska
 export type Localized = {

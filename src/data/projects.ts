@@ -8,6 +8,22 @@ import type { Project } from "../types";
 // - repoUrl och liveUrl är valfria, men minst en av dem bör finnas med
 export const projects: Project[] = [
   {
+    id: 7,
+    category: { sv: "E-handel", en: "E-commerce" },
+    title: "The Sound Lab",
+    description: {
+      sv: "Musikbutik med sökning, varukorg och betalning via Stripe, byggd i grupp om tre genom att styra en AI-agent (Claude Code) med tickets och granska och testa varje steg. Jag ansvarade för produkterna: katalog och filter, varukorg, sökning med Algolia och lagersaldo.",
+      en: "Music shop with search, a shopping cart and Stripe payments, built in a group of three by directing an AI agent (Claude Code) with tickets and reviewing and testing every step. I was responsible for the products: the catalogue and filters, the cart, Algolia search and stock levels.",
+    },
+    image: "/images/projects/the-sound-lab.jpg",
+    imageAlt: {
+      sv: "Startsidan i The Sound Lab med sökfält, kategorifilter och produktkort för gitarr, ukulele och mandolin",
+      en: "The Sound Lab’s start page with a search field, category filters and product cards for a guitar, a ukulele and a mandolin",
+    },
+    tags: ["Next.js", "TypeScript", "Supabase"],
+    liveUrl: "https://ai-assisted-seven.vercel.app/",
+  },
+  {
     id: 1,
     category: { sv: "Webbapp", en: "Web app" },
     title: "Budget Tracker",
